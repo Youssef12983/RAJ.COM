@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAJ | Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="starfield"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span>
+        RAJ
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="music.html" class="active">Music</a>
+        <a href="social.html">Social Media</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main class="music-page">
+    <section class="music-top-banner container">
+      <div class="music-top-banner-content glass-card">
+        <img src="images/artist-banner.jpg" alt="RAJ banner" class="music-hero-poster">
+
+        <div class="music-banner-overlay">
+          <span class="section-kicker">Official Catalog</span>
+          <h1>RAJ Music</h1>
+          <p>
+            A real in-site music experience with custom controls, search, progress bar,
+            and a premium dark streaming vibe.
+          </p>
+
+          <div class="music-top-actions">
+            <button class="btn btn-primary" id="playFeaturedBtn">Play Featured</button>
+            <button class="btn btn-secondary" id="pauseFeaturedBtn">Pause</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container music-main-layout">
+      <div class="music-left-column">
+        <div class="music-toolbar glass-card">
+          <div>
+            <span class="section-kicker">Tracks</span>
+            <h2>Catalog</h2>
+          </div>
+
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search track..."
+          />
+        </div>
+
+        <section class="real-player glass-card">
+          <div class="real-player-top">
+            <div class="real-player-meta">
+              <img src="images/respect.jpg" alt="Now Playing Cover" id="playerCover" class="real-player-cover">
+              <div>
+                <span class="track-badge">Now Playing</span>
+                <h3 id="playerTitle">No track selected</h3>
+                <p id="playerArtist">RAJ Catalog</p>
+              </div>
+            </div>
+
+            <div class="real-player-buttons">
+              <button class="control-btn" id="prevBtn" aria-label="Previous">⏮</button>
+              <button class="control-btn control-btn-main" id="playPauseBtn" aria-label="Play or Pause">▶</button>
+              <button class="control-btn" id="nextBtn" aria-label="Next">⏭</button>
+            </div>
+          </div>
+
+          <div class="real-progress-row">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="progressBar" value="0" min="0" max="100">
+            <span id="duration">0:00</span>
+          </div>
+
+          <div class="real-volume-row">
+            <span>Volume</span>
+            <input type="range" id="volumeBar" min="0" max="100" value="100">
+          </div>
+
+          <audio id="mainAudio"></audio>
+        </section>
+
+        <section class="track-list-clean" id="trackList">
+
+          <article class="clean-track-card glass-card track-item"
+            data-title="Respect"
+            data-artist="RAJ"
+            data-cover="images/respect.jpg"
+            data-src="music/Respect .mp3">
+            <div class="clean-track-cover-wrap">
+              <img src="images/respect.jpg" alt="Respect cover" class="clean-track-cover">
+            </div>
+
+            <div class="clean-track-info">
+              <span class="clean-track-type">Single</span>
+              <h3>Respect</h3>
+              <p>Featured release with a dark melodic vibe and strong visual identity.</p>
+            </div>
+
+            <div class="clean-track-meta">
+              <button class="mini-btn play-track-btn">Play</button>
+            </div>
+          </article>
+
+          <article class="clean-track-card glass-card track-item"
+            data-title="CMS"
+            data-artist="RAJ"
+            data-cover="images/CMS.jpg"
+            data-src="music/CMS.mp3">
+            <div class="clean-track-cover-wrap">
+              <img src="images/CMS.jpg" alt="CMS cover" class="clean-track-cover">
+            </div>
+
+            <div class="clean-track-info">
+              <span class="clean-track-type">Collab</span>
+              <h3>CMS</h3>
+              <p>Collaborative release with a hard sound and premium dark presentation.</p>
+            </div>
+
+            <div class="clean-track-meta">
+              <button class="mini-btn play-track-btn">Play</button>
+            </div>
+          </article>
+
+          <article class="clean-track-card glass-card track-item"
+            data-title="TETHER"
+            data-artist="RAJ"
+            data-cover="images/TETHER.jpg"
+            data-src="music/TETHER.mp3">
+            <div class="clean-track-cover-wrap">
+              <img src="images/TETHER.jpg" alt="TETHER cover" class="clean-track-cover">
+            </div>
+
+            <div class="clean-track-info">
+              <span class="clean-track-type">Single</span>
+              <h3>TETHER</h3>
+              <p>Dark energy, melodic atmosphere, and a clean streaming-platform vibe.</p>
+            </div>
+
+            <div class="clean-track-meta">
+              <button class="mini-btn play-track-btn">Play</button>
+            </div>
+          </article>
+
+          <article class="clean-track-card glass-card track-item"
+            data-title="BASIC"
+            data-artist="RAJ"
+            data-cover="images/BASIC.jpg"
+            data-src="music/BASIC.mp3">
+            <div class="clean-track-cover-wrap">
+              <img src="images/BASIC.jpg" alt="BASIC cover" class="clean-track-cover">
+            </div>
+
+            <div class="clean-track-info">
+              <span class="clean-track-type">Single</span>
+              <h3>BASIC</h3>
+              <p>A sharp visual identity with a minimalist dark card and clean layout.</p>
+            </div>
+
+            <div class="clean-track-meta">
+              <button class="mini-btn play-track-btn">Play</button>
+            </div>
+          </article>
+
+          <article class="clean-track-card glass-card track-item"
+            data-title="LULU LEMON"
+            data-artist="RAJ"
+            data-cover="images/30 MINS IN DA BOOTH.jpg"
+            data-src="music/LULU LEMON.mp3">
+            <div class="clean-track-cover-wrap">
+              <img src="images/30 MINS IN DA BOOTH.jpg" alt="LULU LEMON cover" class="clean-track-cover">
+            </div>
+
+            <div class="clean-track-info">
+              <span class="clean-track-type">Track</span>
+              <h3>LULU LEMON</h3>
+              <p>A clean premium card with real playback directly inside the website.</p>
+            </div>
+
+            <div class="clean-track-meta">
+              <button class="mini-btn play-track-btn">Play</button>
+            </div>
+          </article>
+
+        </section>
+      </div>
+
+      <aside class="music-right-column">
+        <div class="sidebar-card glass-card">
+          <span class="section-kicker">Player Status</span>
+          <div class="now-playing" id="nowPlaying">
+            <strong>No track playing</strong>
+            <span>Select a song to start</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card glass-card">
+          <span class="section-kicker">Music Info</span>
+          <h3>RAJ Catalog</h3>
+          <p>
+            Fully custom audio player inside the website with real controls, real search,
+            and no external platform branding.
+          </p>
+        </div>
+
+        <div class="sidebar-card glass-card">
+          <span class="section-kicker">Quick Access</span>
+          <ul class="side-links">
+            <li><a href="#trackList">Browse Tracks</a></li>
+            <li><a href="index.html">Back Home</a></li>
+            <li><a href="social.html">Open Social Media</a></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 RAJ. All rights reserved.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="music.html">Music</a>
+        <a href="social.html">Social Media</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
